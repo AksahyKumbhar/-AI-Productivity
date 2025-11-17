@@ -1,0 +1,10 @@
+project_id = "bllxkmlauflrezwxelon"
+
+[functions.analyze-readability]
+verify_jwt = false
+
+[functions.analyze-ats]
+verify_jwt = false
+
+[functions.regenerate-suggestion]
+verify_jwt = false
